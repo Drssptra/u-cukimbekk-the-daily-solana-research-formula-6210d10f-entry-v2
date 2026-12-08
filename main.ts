@@ -10,7 +10,7 @@ const entry = [
   "5) NARRATIVE: X lists (Solana, core devs, 15 ecosystem accounts), governance forums, Agave/Jito GitHub releases; flag only items with a primary-source link.",
   "ROUTING: score each flag 1-3 on size x novelty x urgency; score >=6 = instant Telegram alert with source, number, threshold crossed, and the 'so what' in one line; 3-5 = 08:00 digest; <3 = log only.",
   "DEDUP: hash token+signal+day; the same hash never re-alerts. COOLDOWN: 6h per token, 24h per narrative unless a new threshold is crossed.",
-  "CLOSE: write 3 bullets — what changed, what I did, what would make me act tomorrow; no trade without a written invalidation.",
+  "CLOSE: write 3 bullets — what changed, what I did, what makes me act tomorrow; no trade without written invalidation or size.",
 ].join(" ");
 
 if (entry.length < 900 || entry.length > 1400)
